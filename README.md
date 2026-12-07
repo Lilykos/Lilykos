@@ -1,10 +1,12 @@
 # Hey, I'm Ilias 👋
 
-**Data engineer & builder** · Geneva, Switzerland
+**AI & data engineer** · Geneva, Switzerland
 
-I build the less glamorous half of data work — pipelines, schemas and quality systems that make data useful and trustworthy. Over the past decade, I've worked on everything from laboratory data and food safety to research infrastructure and machine learning, with teams at **Nestlé R&D, CERN, the University of Amsterdam and Elsevier**.
+I build AI systems and the data foundations behind them. Over the past decade, my work has taken me from NLP and information retrieval research to production RAG, machine learning and data pipelines.
 
-I enjoy taking a problem people have lived with for years and finding a simpler way to work with it. Lately, that includes building tools for the coding agents I work with.
+At **Nestlé R&D**, I led the technical work on a food safety RAG system and the pipelines behind it, improving automated field validation from 30% to 78%. At **CERN**, I helped build research data preservation tools for the LHC experiments; at the **University of Amsterdam** and **Elsevier**, I worked on ML infrastructure, search and NLP.
+
+I have an MSc in Data Science from the University of Amsterdam, and my work on [Classy](https://github.com/Lilykos/classy) and [Clusterix](https://github.com/Lilykos/clusterix) was presented at ACM CIKM and IEEE VDS. I enjoy making complex things easier to work with — lately, that includes building tools for the coding agents I use.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ilias%20Koutsakis-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ilias-koutsakis)
 [![Email](https://img.shields.io/badge/Email-get%20in%20touch-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ilias.koutsakis@gmail.com)
@@ -59,6 +61,8 @@ OpenRouter and DeepSeek side by side: see what's left on your accounts and how l
 
 ### Things I've worked with
 
-Python · SQL · Spark · Databricks · Snowflake · Airflow · JavaScript · TypeScript
+**AI & NLP** · LangChain · OpenAI APIs · Hugging Face · PyTorch · scikit-learn · spaCy · FAISS · RAGAS
 
-<sub>Data engineering · Machine learning · Information retrieval · Research data</sub>
+**Data & infrastructure** · Airflow · Snowflake · Spark · Databricks · PostgreSQL · Elasticsearch · Docker · AWS · Azure
+
+**Languages** · Python · SQL · Scala · Java · JavaScript · TypeScript
