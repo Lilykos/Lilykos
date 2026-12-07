@@ -2,89 +2,63 @@
 
 **Data engineer & builder** · Geneva, Switzerland
 
-I like making complex things easier to work with — from research data and machine learning to the tools I use with coding agents.
+I build the less glamorous half of data work — pipelines, schemas and quality systems that make data useful and trustworthy. Over the past decade, I've worked on everything from laboratory data and food safety to research infrastructure and machine learning, with teams at **Nestlé R&D, CERN, the University of Amsterdam and Elsevier**.
 
-[Tools](#tools) &nbsp;·&nbsp; [Orca plugins](#orca-plugins) &nbsp;·&nbsp; [Work](#work) &nbsp;·&nbsp; [Get in touch](mailto:ilias.koutsakis@gmail.com)
+I enjoy taking a problem people have lived with for years and finding a simpler way to work with it. Lately, that includes building tools for the coding agents I work with.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ilias%20Koutsakis-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ilias-koutsakis)
+[![Email](https://img.shields.io/badge/Email-get%20in%20touch-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ilias.koutsakis@gmail.com)
 
 ---
 
 ## Tools
 
-Projects exploring how visual interfaces can help people make sense of data.
+Visual tools for exploring data and making sense of machine learning.
 
-<table>
-<tr>
-<td width="46%" align="center">
-<a href="https://github.com/Lilykos/clusterix"><img src="https://i.imgur.com/CH6tN10.png" alt="Clusterix logo" width="350"></a>
-</td>
-<td width="54%">
+<a href="https://github.com/Lilykos/clusterix"><img align="left" src="https://i.imgur.com/CH6tN10.png" alt="Clusterix logo" width="200"></a>
 
 ### [Clusterix ↗](https://github.com/Lilykos/clusterix)
-
 Explore clustered data visually. Try different algorithms and parameters, then investigate the results in your browser.
 
 <sub>VISUAL ANALYTICS · CLUSTERING · PYTHON</sub>
 
-</td>
-</tr>
-<tr>
-<td width="54%">
+<br clear="all">
+
+<a href="https://github.com/Lilykos/classy"><img align="right" src="https://i.imgur.com/nnRNyNE.png" alt="Classy logo" width="240"></a>
 
 ### [Classy ↗](https://github.com/Lilykos/classy)
-
-A visual analytics environment for exploring text classification and comparing machine learning models.
+Explore text classification and compare machine learning models through a visual analytics interface.
 
 <sub>VISUAL ANALYTICS · MACHINE LEARNING · PYTHON</sub>
 
-</td>
-<td width="46%" align="center">
-<a href="https://github.com/Lilykos/classy"><img src="https://i.imgur.com/nnRNyNE.png" alt="Classy logo and visual analytics tagline" width="350"></a>
-</td>
-</tr>
-</table>
+<br clear="all">
 
 ## Orca plugins
 
-Small tools for seeing and shaping the work of coding agents in [Orca](https://github.com/stablyai/orca).
+Tools for seeing and shaping the work of coding agents in [Orca](https://github.com/stablyai/orca).
 
-<table>
-<tr>
-<td width="46%" align="center">
-<a href="https://github.com/Lilykos/fishbone-progress"><img src="https://raw.githubusercontent.com/Lilykos/fishbone-progress/main/docs/catalog/cover.webp" alt="fishbone Progress dashboard" width="350"></a>
-</td>
-<td width="54%">
+<a href="https://github.com/Lilykos/fishbone-progress"><img align="left" src="https://raw.githubusercontent.com/Lilykos/fishbone-progress/main/docs/catalog/cover.webp" alt="fishbone Progress dashboard" width="230"></a>
 
 ### [fishbone Progress ↗](https://github.com/Lilykos/fishbone-progress)
-
 A live dashboard for each worktree: follow tasks, see what's stuck and find questions that need you.
 
 <sub>PROGRESS · AGENTS · ORCA</sub>
 
-</td>
-</tr>
-<tr>
-<td width="54%">
+<br clear="all">
 
-### [fishbone Design ↗](https://github.com/Lilykos/fishbone-design)
+<a href="https://github.com/Lilykos/fishbone-api-usage"><img align="right" src="https://raw.githubusercontent.com/Lilykos/fishbone-api-usage/main/images/cover.png" alt="fishbone API Usage" width="230"></a>
 
-A shared canvas where agents draw designs and you can review, comment and refine them together.
+### [fishbone API Usage ↗](https://github.com/Lilykos/fishbone-api-usage)
+OpenRouter and DeepSeek side by side: see what's left on your accounts and how long it might last.
 
-<sub>DESIGN · COLLABORATION · ORCA</sub>
+<sub>API USAGE · SPENDING · ORCA</sub>
 
-</td>
-<td width="46%" align="center">
-<a href="https://github.com/Lilykos/fishbone-design"><img src="https://raw.githubusercontent.com/Lilykos/fishbone-design/main/docs/images/canvas-review-dark.png" alt="fishbone Design canvas with artboards and review comments" width="350"></a>
-</td>
-</tr>
-</table>
-
-## Work
-
-I've spent the last decade building data infrastructure and research tools at **Nestlé R&D**, **CERN**, the **University of Amsterdam** and **Elsevier**. My work has ranged from laboratory data pipelines and quality systems to research preservation, information retrieval and machine learning.
-
-**Some technologies I've worked with**  
-Python · SQL · Spark · Databricks · Snowflake · Airflow · JavaScript · TypeScript
+<br clear="all">
 
 ---
 
-<sub>Based in Geneva · [LinkedIn](https://linkedin.com/in/ilias-koutsakis) · [Email](mailto:ilias.koutsakis@gmail.com)</sub>
+### Things I've worked with
+
+Python · SQL · Spark · Databricks · Snowflake · Airflow · JavaScript · TypeScript
+
+<sub>Data engineering · Machine learning · Information retrieval · Research data</sub>
