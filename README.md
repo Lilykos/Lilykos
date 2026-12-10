@@ -1,6 +1,6 @@
 # Hey, I'm Ilias 👋
 
-**AI & data engineer** · Geneva, Switzerland
+**AI & Data Engineer** · Geneva, Switzerland
 
 I build AI systems and the data foundations behind them. Over the past decade, my work has taken me from NLP and information retrieval research to production RAG, machine learning and data pipelines.
 
